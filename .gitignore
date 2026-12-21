@@ -54,3 +54,6 @@ database/seeders/data/legacy/
 live_db.txt
 /public/wp-content
 .mcp.json
+
+.gitignore.append
+database/seeders/data/legacy.zip
