@@ -1,0 +1,182 @@
+[
+ {
+  "wp_id": "238",
+  "status": "publish",
+  "slug": "johannesburg-south-africa",
+  "title": "South Africa",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-23 03:03:19",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 63 179 2418",
+   "wpcf-email": "info@ClearanceCentral.co.za",
+   "wpcf-physical-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-postal-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-store-latitude": "-32.3976912",
+   "wpcf-store-longitude": "20.657885",
+   "wpcf-province": "Gauteng",
+   "wpcf-country": "South Africa",
+   "wpcf-distributor": "0"
+  }
+ },
+ {
+  "wp_id": "1869",
+  "status": "publish",
+  "slug": "harare-zimbabwe-2",
+  "title": "Zimbabwe",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-22 15:54:12",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 87 195 1040",
+   "wpcf-email": "info@ClearanceCentral.co.za",
+   "wpcf-physical-address": "3194 Old Highfields,\nHarare,\nZimbabwe",
+   "wpcf-postal-address": "3194 Old Highfields,\nHarare,\nZimbabwe",
+   "wpcf-store-latitude": "-17.8165877",
+   "wpcf-store-longitude": "30.916772",
+   "wpcf-province": "Harare",
+   "wpcf-country": "Zimbabwe",
+   "wpcf-distributor": "0"
+  }
+ },
+ {
+  "wp_id": "1870",
+  "status": "publish",
+  "slug": "kenya",
+  "title": "Kenya",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-22 15:50:42",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 87 195 1040",
+   "wpcf-email": "info@ClearanceCentral.co.za",
+   "wpcf-physical-address": "PO Box 7281 - 00300\nKitengela\nKenya",
+   "wpcf-postal-address": "PO Box 7281 - 00300\nKitengela\nKenya",
+   "wpcf-store-latitude": "-1.303208",
+   "wpcf-store-longitude": "36.7773567",
+   "wpcf-province": "Nairobi",
+   "wpcf-country": "Kenya",
+   "wpcf-distributor": "0"
+  }
+ },
+ {
+  "wp_id": "1872",
+  "status": "publish",
+  "slug": "malawi",
+  "title": "Malawi",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-22 14:59:45",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 87 195 1040",
+   "wpcf-email": "info@ClearanceCentral.co.za",
+   "wpcf-physical-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-postal-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-store-latitude": "-13.9551909",
+   "wpcf-store-longitude": "33.7225254",
+   "wpcf-province": "Lilongwe",
+   "wpcf-country": "South Africa",
+   "wpcf-distributor": "0"
+  }
+ },
+ {
+  "wp_id": "1873",
+  "status": "publish",
+  "slug": "zambia",
+  "title": "Zambia",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-22 15:00:56",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 87 195 1040",
+   "wpcf-email": "info@clearancecentral.co.za",
+   "wpcf-physical-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-postal-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-store-latitude": "-15.416786",
+   "wpcf-store-longitude": "28.2036666",
+   "wpcf-province": "Gauteng",
+   "wpcf-country": "South Africa",
+   "wpcf-distributor": "0"
+  }
+ },
+ {
+  "wp_id": "1874",
+  "status": "publish",
+  "slug": "tanzania",
+  "title": "Tanzania",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-22 15:02:15",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-telephone": "+27 87 195 1040",
+   "wpcf-email": "info@clearancecentral.co.za",
+   "wpcf-physical-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-postal-address": "128 Lesley Avenue\nSpaces Building 2\nDesign Quarter\nFourways\n2191",
+   "wpcf-store-latitude": "-6.7695712",
+   "wpcf-store-longitude": "39.114206",
+   "wpcf-province": "Gauteng",
+   "wpcf-country": "South Africa",
+   "wpcf-distributor": "0"
+  }
+ }
+]

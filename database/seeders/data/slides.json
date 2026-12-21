@@ -1,0 +1,123 @@
+[
+ {
+  "wp_id": "1368",
+  "status": "publish",
+  "slug": "clearance-central",
+  "title": "Clearance Central",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-12 10:35:15",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-slide-title": "Clearance Central",
+   "wpcf-slide-intro": "We Get The Job Done Right.",
+   "wpcf-slide-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Slide5.webp"
+  }
+ },
+ {
+  "wp_id": "1370",
+  "status": "publish",
+  "slug": "clearance-central-2",
+  "title": "Clearance Central",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-12 10:36:59",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-slide-title": "Clearance Central",
+   "wpcf-slide-intro": "Money back guarantee",
+   "wpcf-slide-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Slide4.webp"
+  }
+ },
+ {
+  "wp_id": "1474",
+  "status": "publish",
+  "slug": "stop-searching",
+  "title": "Stop Searching",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 19:19:23",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-slide-title": "Stop Searching. Let Us Help You.",
+   "wpcf-slide-intro": "We Specialize in Police Clearances.",
+   "wpcf-slide-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Slide2.webp"
+  }
+ },
+ {
+  "wp_id": "1476",
+  "status": "publish",
+  "slug": "committed-to-helping-you",
+  "title": "Committed to helping you.",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 19:22:44",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-staff-name": "Clearance Central",
+   "wpcf-slide-title": "Clearance Central",
+   "wpcf-slide-intro": "Committed to helping you.",
+   "wpcf-slide-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Slide1-op.webp"
+  }
+ },
+ {
+  "wp_id": "1478",
+  "status": "publish",
+  "slug": "expedited-police-clearance-certificates",
+  "title": "Police Clearance Certificates.",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 18:24:10",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-slide-title": "Clearance Central",
+   "wpcf-slide-intro": "Police Clearance Certificates.",
+   "wpcf-slide-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Slide3.webp"
+  }
+ }
+]

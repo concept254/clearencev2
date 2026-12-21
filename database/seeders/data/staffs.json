@@ -1,0 +1,52 @@
+[
+ {
+  "wp_id": "1430",
+  "status": "publish",
+  "slug": "bongi-ndlovu",
+  "title": "Bongi Ndlovu",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 12:43:16",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-staff-name": "Bongi Ndlovu",
+   "wpcf-staff-position": "Team Lead - Johannesburg",
+   "wpcf-staff-intro": "Bongi comes with years of experience when it comes to dealing with Police Clearance Certificates and getting these processed for all our clients. Bongi currently holds a Bcom Accounting Degree as well as Management Accounting Honours, and she is more than qualified to provide world-class consulting whenever you require a PCC to be processed for you.",
+   "wpcf-staff-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Bongi.jpg"
+  }
+ },
+ {
+  "wp_id": "1433",
+  "status": "publish",
+  "slug": "merjury-shonge",
+  "title": "Merjury Shonge",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 12:47:22",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": [],
+  "meta": {
+   "wpcf-staff-name": "Merjury Shonge",
+   "wpcf-staff-position": "Team Lead - Harare",
+   "wpcf-staff-intro": "Merjury has been managing our Harare office operations for the past 5 years. She holds a Marketing Management Degree. Those who know, getting a Zimbabwean Police Clearance Certificate can be a nightmare for most, but not for Merjury and her team on the ground in Harare. She knows and understands the ins and outs of the system and will get your PCC processed without you having to go through the frustrations.",
+   "wpcf-staff-image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Merjury.jpg"
+  }
+ }
+]

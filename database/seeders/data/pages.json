@@ -1,0 +1,553 @@
+[
+ {
+  "wp_id": "1362",
+  "status": "draft",
+  "slug": "",
+  "title": "South Africa",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-12 09:50:42",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "2143",
+  "status": "draft",
+  "slug": "refund_returns",
+  "title": "Refund and Returns Policy",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2023-11-22 13:23:00",
+  "content": "<!-- wp:paragraph -->\n<p><b>This is a sample page.</b></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<h3>Overview</h3>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Our refund and returns policy lasts 30 days. If 30 days have passed since your purchase, we can’t offer you a full refund or exchange.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>To be eligible for a return, your item must be unused and in the same condition that you received it. It must also be in the original packaging.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Several types of goods are exempt from being returned. Perishable goods such as food, flowers, newspapers or magazines cannot be returned. We also do not accept products that are intimate or sanitary goods, hazardous materials, or flammable liquids or gases.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Additional non-returnable items:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul>\n<li>Gift cards</li>\n<li>Downloadable software products</li>\n<li>Some health and personal care items</li>\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>To complete your return, we require a receipt or proof of purchase.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Please do not send your purchase back to the manufacturer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>There are certain situations where only partial refunds are granted:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul>\n<li>Book with obvious signs of use</li>\n<li>CD, DVD, VHS tape, software, video game, cassette tape, or vinyl record that has been opened.</li>\n<li>Any item not in its original condition, is damaged or missing parts for reasons not due to our error.</li>\n<li>Any item that is returned more than 30 days after delivery</li>\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<h2>Refunds</h2>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<b>Late or missing refunds</b>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If you haven’t received a refund yet, first check your bank account again.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Then contact your credit card company, it may take some time before your refund is officially posted.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Next contact your bank. There is often some processing time before a refund is posted.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If you’ve done all of this and you still have not received your refund yet, please contact us at {email address}.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<b>Sale items</b>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Only regular priced items may be refunded. Sale items cannot be refunded.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<h2>Exchanges</h2>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We only replace items if they are defective or damaged. If you need to exchange it for the same item, send us an email at {email address} and send your item to: {physical address}.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<h2>Gifts</h2>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If the item was marked as a gift when purchased and shipped directly to you, you’ll receive a gift credit for the value of your return. Once the returned item is received, a gift certificate will be mailed to you.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If the item wasn’t marked as a gift when purchased, or the gift giver had the order shipped to themselves to give to you later, we will send a refund to the gift giver and they will find out about your return.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<h2>Shipping returns</h2>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>To return your product, you should mail your product to: {physical address}.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>You will be responsible for paying for your own shipping costs for returning your item. Shipping costs are non-refundable. If you receive a refund, the cost of return shipping will be deducted from your refund.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Depending on where you live, the time it may take for your exchanged product to reach you may vary.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If you are returning more expensive items, you may consider using a trackable shipping service or purchasing shipping insurance. We don’t guarantee that we will receive your returned item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<h2>Need help?</h2>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Contact us at {email} for questions related to refunds and returns.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "7",
+  "status": "publish",
+  "slug": "shop",
+  "title": "Products",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 11:22:57",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "8",
+  "status": "publish",
+  "slug": "cart",
+  "title": "Cart",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 11:22:57",
+  "content": "[woocommerce_cart]",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "9",
+  "status": "publish",
+  "slug": "checkout",
+  "title": "Checkout",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 11:22:57",
+  "content": "[woocommerce_checkout]",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "10",
+  "status": "publish",
+  "slug": "my-account",
+  "title": "My Account",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 11:22:57",
+  "content": "[woocommerce_my_account]",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "18",
+  "status": "publish",
+  "slug": "contact-us",
+  "title": "Contact us",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 12:31:19",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/apply.jpg",
+  "seo": {
+   "title": "Contact Clearance Central Today",
+   "description": "We are ready to help with the application of your police clearance certificates in South Africa or Zimbabwe. Contact us now!",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "20",
+  "status": "publish",
+  "slug": "news",
+  "title": "News",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 12:31:30",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "26",
+  "status": "publish",
+  "slug": "products",
+  "title": "Products",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-16 12:32:18",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "Aska Traders PTY LTD currently is a pioneer in the consumable food product supplier business. We have dedicated employees providing innovative solutions, High Quality products, and great farmers that work closely to meet our client demands.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "37",
+  "status": "publish",
+  "slug": "about-us",
+  "title": "About us",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-02-17 11:05:44",
+  "content": "<span style=\"font-weight: 400;\">At Clearance Central, we’re 100% committed to being your trusted go-to document services experts, providing convenience in processing the below services on your behalf:</span>\n<ul>\n \t<li><span style=\"font-weight: 400;\">South African, Zimbabwean, Kenyan, Namibian, Zambian, Malawian, Botswana and Tanzanian </span>Police Clearance Certificates (PCC)</li>\n \t<li>Document Apostille on required paperwork, through government institutions such as the Department of International Relations and Cooperation (DIRCO)</li>\n \t<li>Translation of documents into Spanish, Portuguese, Czech, French and Italian - conducted by qualified professionals accredited by the South African Translators' Institute</li>\n \t<li>Zimbabwean Birth Certificates, Marriage Certificates and Letter of No Impediment</li>\n \t<li>South African Letter of No Impediment</li>\n \t<li>Background Screening through electronic fingerprint checks that are verified against the SAPS Criminal Record Centre database</li>\n \t<li>South African Council for Educators (SACE) Clearance Certificate, required by education professionals before they can start teaching</li>\n</ul>\nAll our service offerings are aimed at providing clients with maximum value for money and convenience, catering to all your document service needs on your behalf - no matter where you are situated in the world.\n\n<span style=\"font-weight: 400;\">Our offices are located in Johannesburg and Harare, and we also have credible Clearance Central agents who form part of our remote network of representatives across the African continent.</span>\n\n<em><strong>Clearance Central is NOT by any definition or means, a government organisation, an entity appointed by the government or affiliated with any government department. We are an independently registered company.</strong></em>\n\n<span style=\"font-weight: 400;\">Get in touch and let us assist with all your document needs - swiftly and securely.</span>",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Option-3.jpg",
+  "seo": {
+   "title": "About Us",
+   "description": "With offices located in Johannesburg and Harare, we have a dedicated team of industry professionals waiting to assist you.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "170",
+  "status": "publish",
+  "slug": "support",
+  "title": "Support",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-03-14 20:55:02",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "176",
+  "status": "publish",
+  "slug": "site-map",
+  "title": "Site Map",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2016-03-14 20:55:45",
+  "content": "[wp_sitemap_page]",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1382",
+  "status": "publish",
+  "slug": "meet-the-team",
+  "title": "Meet the Team",
+  "parent_wp_id": "37",
+  "menu_order": "0",
+  "published_at": "2020-03-16 11:02:10",
+  "content": "<!-- wp:paragraph -->\n<p><strong>Bongi Ndlovu (Team Lead - Johannesburg)</strong><br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Bongi comes with years of experience when it comes to dealing with Police Clearance Certificates and getting these processed for all our clients. Bongi currently holds a Bcom Accounting Degree as well as Management Accounting Honours, and she is more than qualified to provide world-class consulting whenever you require a PCC to be processed for you.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Merjury Shonge (Team Lead - Harare)</strong><br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Over the past 5 years, Merjury has been in the game of getting Police Clearance Certificates processed successfully for all our clients, and she holds a Marketing Management Degree. Zimbabwean Police Clearance Certificate processes can be a nightmare for most, but not for Merjury. She knows and understands the ins and outs of the system and will get your PCC processed without you having to stand and wait in never-ending queues.<br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><br></p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1384",
+  "status": "publish",
+  "slug": "faqs",
+  "title": "FAQ’s",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-16 11:07:19",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/happy-lady-resize.jpg",
+  "seo": {
+   "title": "How To Apply For A Police Clearance",
+   "description": "Frequently asked questions around South African and Zimbabwean Police Clearances.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1390",
+  "status": "publish",
+  "slug": "how-it-works",
+  "title": "How it works",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-17 09:03:06",
+  "content": "<!-- wp:paragraph -->\n<p><strong>Convenient Document Applications</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>If you've just got a new job, wish to travel overseas, apply for permanent residence or citizenship abroad, intend to get married to a foreign national or are in the process of hiring a new employee, you will need to apply for one of the following services, which Clearance Central will gladly handle on your behalf:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul id=\"block-23a1f6e6-14a7-4804-930e-8c2c0d82c790\"><li>Police Clearance Certificate (PCC)</li><li>Document Apostille Services</li><li>Document Translation Services</li><li>Birth Certificates</li><li>Marriage Certificates</li><li>Letter of No Impediment </li><li>Criminal Record Background Checks</li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>When you choose the above services offered by Clearance Central, it is important to remember that you as the client have a role to play in ensuring that you provide us with the correct information, so that there are no unnecessary delays during the process of submitting document applications on your behalf.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Our Submission Process</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul id=\"block-0e06817a-e038-4ba3-a4f3-c50ad36620aa\"><li>Download the relevant application form</li><li>Make sure to fill out all your information correctly (this is extremely important)</li><li>Send us your completed application form together with all relevant supporting documents via courier</li><li>It is our recommendation that you use a reputable courier service, such as DHL, FedEx (for clients living abroad) and The Courier Guy (for clients living in South Africa)</li><li>Our team at Clearance Central will handle the submission process and any follow-ups required on your behalf</li><li>Once the application process is complete, we will email a scanned copy for you to verify and check if all your information is correct</li><li>Once confirmed, we will send the original to you via courier - no matter where you are in the world</li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>All our document application and submission processes that we handle on your behalf have been optimised to guarantee security, convenience and swift turnaround times.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Option-3-1.jpg",
+  "seo": {
+   "title": "How To Get A Police Clearance Certificate",
+   "description": "Find out the steps you need to take to get your SAPS or Zimbabwean police clearance.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1394",
+  "status": "publish",
+  "slug": "downloads",
+  "title": "Downloads",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-17 09:10:30",
+  "content": "<!-- wp:paragraph -->\n<p>Download all the forms you need here and let Clearance Central help you get this process started and completed.<br></p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Option-1.jpg",
+  "seo": {
+   "title": "Download The SAPS 91a Form | Fingerprints Form",
+   "description": "Download the SAPS Police Clearance 91a (application form).",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1440",
+  "status": "publish",
+  "slug": "services",
+  "title": "Services",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-18 13:45:45",
+  "content": "<!-- wp:paragraph -->\n<p>Clearance Central is the go-to document specialist company, and we are committed to providing quality and convenience to all our clients when conducting expert service delivery in applying for the below certificates on your behalf:</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/apply.jpg",
+  "seo": {
+   "title": "Professional Document Facilitation Services",
+   "description": "We’re 100% committed to being your trusted go-to document services experts, providing convenience in processing documents on your behalf.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1486",
+  "status": "publish",
+  "slug": "testimonials",
+  "title": "Testimonials",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-19 07:48:53",
+  "content": "<!-- wp:paragraph -->\n<p>At Clearance Central, we’re 100% committed to be your trusted go-to agent that will make sure we cater to your every need when it comes to the successful processing of your South African and Zimbabwean Police Clearance Certificates (PCC). No matter where you are in the world, call on us to get this vital document to you swiftly and timeously.<br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Our services come with a complete <strong><em>MONEY BACK GUARANTEE</em></strong>, should we fail to deliver within the stipulated timelines.<br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>With offices located in Johannesburg and Harare, we have a dedicated team of industry professionals waiting to assist you with your PCC requests, ensuring that you sit back and relax comfortably wherever you are, while we get your documents processed and completed in record time.<br></p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/satisfaction-client.jpg",
+  "seo": {
+   "title": "Clearance Central Testimonials",
+   "description": "Here is what our past clients have had to say about our service",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1534",
+  "status": "publish",
+  "slug": "thank-you",
+  "title": "Thank You, read our reviews below",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-03-22 12:08:19",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2020/03/Option-3.jpg",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1556",
+  "status": "publish",
+  "slug": "payments-old",
+  "title": "Payments",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-05-06 12:16:55",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1684",
+  "status": "publish",
+  "slug": "payments",
+  "title": "Payments",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2020-05-16 09:16:29",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "Testing Page",
+   "description": "characters. Most search engines use a maximum of 160 chars for the description.characters. Most search engines use a maximum of 160 chars for the description.characters. Most search engines use a maximum of 160 chars for the description.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1793",
+  "status": "publish",
+  "slug": "background-screening",
+  "title": "Background Screening",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-03 16:53:42",
+  "content": "<!-- wp:paragraph -->\n<p>Today’s business conditions require employers to optimise on cost-effective operations, while maintaining quality service delivery. For this to be a consistent aspect of any company’s overall perception, employers need to ensure that all internal personnel and external suppliers are who they say they are, and that they do not have any outstanding criminal records in their names within the SAPS Criminal Record Centre database.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The best way for this to happen is by conducting background screening or background checks on potential and existing staff. The information retrieved provides any employer with relevant information that:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul><li>verifies the identity of an employee or job applicant</li><li>confirms whether an employee or job applicant has an existing criminal record or not</li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><strong>Benefits of Background Screening</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>By conducting background screening on employees, employers are satisfied with the confidence of knowing that their ways of doing business are above board and that there is no risk of experiencing reputational damage, due to false information supplied by staff and job seekers who have applied for a vacancy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Employing the best candidates for a job is a vital decision that is faced by employers and HR managers, helping businesses to avoid being negatively perceived from a public view point, as well as encountering unnecessary fall-backs due to negligence that results in a contradiction of the law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>At Clearance Central we provide employers the convenience of conducting criminal record background checks on your behalf, giving you peace of mind in knowing that your hiring stipulations are fully satisfied – therefore allowing you to focus your energy on running a business that has that much more of a competitive edge.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2021/04/finger-2081169.jpg",
+  "seo": {
+   "title": "Employee Background Screening",
+   "description": "We provide employers the convenience of conducting criminal record background checks on your behalf,",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1796",
+  "status": "publish",
+  "slug": "fingerprints-for-sace",
+  "title": "Fingerprints for SACE",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-03 16:58:50",
+  "content": "<!-- wp:paragraph -->\n<p>The South African Council for Educators or SACE is the professional council that governs the enhancement status of teaching as a profession by monitoring adequate requirements of educator registration, progressive development of the occupation on a professional level and maintaining a standard code of ethics which are to be upheld by all educators.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Section 21 of the South African Council for Educators Act, 2000 requires that:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list {\"ordered\":true,\"type\":\"1\"} -->\n<ol type=\"1\"><li>every educator contemplated by the Act must register with the Council before appointment to a teaching post.</li><li>no person may be employed as an educator by an employer unless that person is registered with the Council.</li></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><strong>Clearance Certificates for SACE</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Since the 1<sup>st</sup> of January 2019, it has been a legal requirement that all new SACE registration applicants, including updates and renewals, need to submit a certified South African Police Clearance Certificate not older than six months at the time of registration, along with all other necessary documentation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Clearance Central is your trusted agent in assisting anyone in need of a SACE Police Clearance Certificate, as we will handle the PCC request on your behalf, ensuring that any and all educator identification is correct, corresponding to what has been filled out on the SACE application form, as well as verifying that any and all educators applying for SACE registration are void of a criminal record or criminal history.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Our SACE Police Clearance Certificate process is speedy, providing added convenience to those who require this document through a reliable offering that saves both time and money.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>With SACE being mandated to bring support and career development of all teachers to the educational forefront, Clearance Central is here to assist you on your way to becoming a leader in the teaching segment – by guiding you every step of the way when you need to obtain an authentic SACE PCC, all while making sure that the process is one which prioritises cost-effectiveness for you.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "https://clearancecentral.co.za/wp-content/uploads/2021/04/finger-2081169.jpg",
+  "seo": {
+   "title": "Fingerprints for SACE",
+   "description": "Our SACE Police Clearance Certificate process is speedy, providing added convenience to those who require this document through a reliable offering that saves both time and money.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1835",
+  "status": "publish",
+  "slug": "terms-conditions",
+  "title": "Terms & conditions",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-17 08:23:09",
+  "content": "<!-- wp:paragraph -->\n<p><strong><em>Terminology of noted asterisks (*):</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul><li><strong><em>*Specified client groups – Individuals who are legible to seek and receive services offered by Clearance Central</em></strong><em></em></li><li><strong><em>*The business – Referring to Clearance Central and its employees in this instance</em></strong><em></em></li><li><strong><em>*The client/Clients - Referring to anyone or any organisation receiving services rendered by Clearance Central</em></strong><em></em></li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><em>Below are the Terms and Conditions that you as a client adhere to during all service-rendering that takes place through Clearance Central.</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><em>By making use of the service(s) and/or product(s) offered by Clearance Central, you agree to be bound by these Terms and Conditions:</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list {\"ordered\":true,\"type\":\"1\"} -->\n<ol type=\"1\"><li><strong><em>Clearance Central is a legally registered document service provider facilitating in following areas of product offerings:</em></strong><strong><em></em></strong><ol><li><em> Police Clearance Certificate applications on behalf of *specified client groups;</em></li></ol><ol><li><em> Document Apostilling on behalf of *specified client groups;</em></li></ol><ol><li><em> Document certification/Commissioner of Oaths on behalf of *specified client groups;</em></li></ol><ol><li><em> Background Screening/Electronic Fingerprint Verification against SAPS Criminal Record Centre Database on behalf of *specified client groups;</em></li></ol><ol><li><em> Background Screening/Electronic Fingerprint Verification for South African Council for Educators (SACE) Police Clearance Certificate applications on behalf of *specified client groups;</em></li></ol><ol><li><em> Document Translation on behalf of *specified client groups.</em></li></ol></li><li><strong><em>Service Indemnity Pertaining to Results Received:</em></strong><ol><li><em> Clearance Central cannot be held liable for any undesirable results received on behalf of the client;</em></li></ol><ol><li><em> Apart from a service being rendered within stipulated timelines, Clearance Central cannot be held accountable for a result deemed as “unfavourable” to the client upon completion, where applicable. (E.g. Rejected Police Clearance Certificate applications, Criminal Record Background Checks confirming pending/ongoing/current conviction status.)</em></li></ol></li><li><strong><em>Service Indemnity Pertaining to Processes Undertaking:</em></strong><ol><li><em> Clearance Central is not an official government organisation or legally appointed advisory institution;</em></li></ol><ol><li><em> All services rendered by Clearance Central are conducted upon request by clients;</em></li></ol><ol><li><em> Clearance Central neither does not issue Police Clearance Certificates, nor verify the criminal record status of individuals;</em></li></ol><ol><li><em> Clearance Central services are facilitated processes undertaken on behalf of clients upon request.</em></li></ol></li><li><strong><em>Payment of Services:</em></strong><ol><li><em> Clearance Central will not conduct any service offering before receiving full payment of the offering(s) desired by client;</em></li></ol><ol><li><em> Clients are responsible for ensuring that the correct service requested is indeed the required offering being sought after;</em></li></ol><ol><li><em>Clearance Central will issue an official invoice to the client before payment can be made for any service or product offering;</em></li></ol></li><li><strong><em>Submission of Documents and Application Forms to Clearance Central:</em></strong><ol><li><em> Clients are required to submit relevant application forms and additional documents necessary for a service to be rendered by Clearance Central, via courier, at the cost of the client.</em></li></ol></li><li><strong><em>Stipulated Timelines of Services Rendered:</em></strong><ol><li><em> Clearance Central will communicate service/product-specific timeline ranges for which clients may expect completion of the requested offering;</em></li></ol><ol><li><em> Clearance Central will fully commit to rendering completed services within stipulated timelines communicated to clients, relevant to all product offerings;</em></li></ol><ol><li><em> In the unfortunate event of unforeseen circumstances due to causes beyond the control of Clearance Central employees, the business reserves the right to extend/adjust timeframes upon which clients are to expect full completion of requested services rendered.</em></li></ol></li><li><strong><em>Return of Original Documents to Clients Upon Completion of Rendered Services:</em></strong><ol><li><em> Upon completion of requested services by clients, Clearance Central will email certified documents to clients so that they may verify/confirm that the information contained within the document applied for on their behalf is correct;</em></li></ol><ol><li><em> Once Clearance Central receives confirmation that the information contained within the document applied for on their behalf is correct, the business will courier the original document to the client(s) at no additional cost;</em></li></ol><ol><li><em> Terms stipulated in point 5.5.1 may result in clients incurring additional costs in the return of completed documents, if stipulations are not adhered to accordingly by the client(s).</em></li></ol></li><li><strong><em>Refund Policy:</em></strong><ol><li><em> If services are not rendered to clients within communicated timelines, due to delays caused by Clearance Central, clients are entitled to a full money-back refund – with regards to the specific product offering requested;</em></li></ol><ol><li><em> Terms stipulated in point 6.6.3 may result in the money-back guarantee being waived by Clearance Central, due to the nature of the circumstance(s) causing delay(s) in requested services being rendered within communicated timeframes.</em></li></ol></li><li><strong><em>The Terms and Conditions stipulated above hold both Clearance Central and all its clients to safe, secure and convenient practices, that are in accordance with the South African law, with the main objective being to render services that facilitate in the satisfactory completion of client needs.</em></strong></li></ol>\n<!-- /wp:list -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1839",
+  "status": "publish",
+  "slug": "clearance-central-document-translation-services",
+  "title": "Document Translation Services",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-04-17 20:47:53",
+  "content": "<!-- wp:paragraph -->\n<p><strong><em>Overview</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Clearance Central accepts any type of document and any type of certificate, whether it’s official government credentials, travel documents, educational certification, medical transcripts, employment applications or personal validation – our accredited interpreters will conveniently handle your enquiry on your behalf so that you can continue doing what you need to.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We work with translators that are accredited by the South African Translators Institute (SATI). This means that we work with expert language professionals who are qualified to ensure that all your documents and certificates will be legally accepted by any Italian institution that requires you to provide relevant paperwork that is typed in grammatically legible Italian.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong><em>Italian Translation</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>As one of South Africa’s leading document and certificate processing companies, Clearance Central continues to push boundaries in catering to all our clients’ needs in the most reliable and convenient ways possible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>As an additional value-add proposition to all our new and existing customers who require their documents and certificates to be translated into the Italian language, we’ll save you the trouble and hassle of trying to find a trustworthy individual or service provider to process this request – and instead, we’ll transcribe your documents and certificates on your behalf, guaranteeing to return your request in 5-10 working days or your money back.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong><em>Spanish Translation</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Clearance Central is one of South Africa’s leading document and certificate processing organisations, and conveniently catering to all our clients’ needs in the in a trustworthy manner of execution is the biggest value uon which we base our high-quality standards on.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Avoid the stress of trying to find a trustworthy individual or service provider to process this for you – instead, we’ll transcribe your documents and certificates using our tried and tested methods, guaranteeing to return your original translated submission within quick turnaround times.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong><em>French Translation</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Clearance Cenral is a reputable South African business which specialises in sorting all your document and certificate needs, no matter where you are in the world. Our expertise is rooted in offering quick turnarounds for all our clients’ needs, affording you unbeatable convenience every time.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>With the French language being spoken across the globe by millions, in both Francophone nations as well as unofficial French territories, we provide all our new and existing customers who require their documents and certificates to be translated into <em>Le Français</em>, the added benefit of a painless process whereby we’ll transcribe your documents and certificates on your behalf, swiftly and securely.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong><em>Portuguese Translation</em></strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Over the years, Clearance Central has built a solid reputation as one of South Africa’s leading document and certificate processing organisations, and the premium service we provide for our clients’ guarantees to meet your needs in a speedy, reliable and convenient manner. </p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "Document Translation Services | Translate Documents ",
+   "description": "Let us help you with translating your documents. We do French, Portuguese, Spanish, Czech translations and more.",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "1899",
+  "status": "publish",
+  "slug": "zimbabwe-documents-legalisation",
+  "title": "Zimbabwe Documents Legalisation",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2021-05-22 14:29:25",
+  "content": "<!-- wp:paragraph -->\n<p>Applying for your Zimbabwean documents to be legally verified in accordance with the Attestation process by yourself, can in many cases become a lengthy and stressful process – as both the Zimbabwe government and the foreign nation receiving your documents, will need to authenticate these certificates across multiple departments – as an assurance measure that mitigates the possibility of fraudulent or forged papers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>When you choose the helpful assistance of Clearance Central to handle your Zimbabwean Document Attestation on your behalf, we are masters in getting the job done right the first time, providing you with convenience that satisfactorily accommodates your needs – in a swift and professional manner.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We are ready to assist with your Zimbabwean Document Attestation needs for the following, but not limited to:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul><li>Birth, Marriage & Death Certificates</li><li>Educational Certificates</li><li>Business Documents</li><li>Police Clearance Certificates</li><li>Medical Reports</li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><strong>Document Attestation Process</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>You will need to send us the below:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul><li>Relevant certified supporting documents (which our team of experts will confirm depending on the nature of your Document Attestation request.)</li><li>Certified copy of the information page on your passport</li><li>Certified copy of the last stamped page on your passport</li><li>Certified copy of your ID</li></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Upon receipt of your documents, our professionals at Clearance Central will oversee the entire process by submitting the application on your behalf to the Zimbabwe Ministry of Foreign Affairs as well as the relevant Embassy of the foreign country. </p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Once the entire process has been successfully completed, we will send you a scanned copy of the Attested documents for you to confirm if your information is correct – and when approved, we will courier your original certificates no matter where you are in the world.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Get in touch with us today and let us provide the convenience you seek for all your Document Attestation requirements and needs.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "2287",
+  "status": "publish",
+  "slug": "home2",
+  "title": "Home2",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2024-03-28 11:56:47",
+  "content": "",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "2516",
+  "status": "publish",
+  "slug": "terms",
+  "title": "Terms and Conditions",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2026-02-05 02:37:01",
+  "content": "<!-- wp:heading --><h2>Terms and Conditions</h2><!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Please read these terms and conditions carefully before using our website and services.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>1. Acceptance of Terms</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>By accessing and using this website, you accept and agree to be bound by the terms and provision of this agreement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>2. Use License</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Permission is granted to temporarily download one copy of the materials on this website for personal, non-commercial transitory viewing only.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>3. Disclaimer</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The materials on this website are provided on an \"as is\" basis. We make no warranties, expressed or implied, and hereby disclaim and negate all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>4. Limitations</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>In no event shall we or our suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on this website.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>5. Revisions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We may revise these terms of service at any time without notice. By using this website you are agreeing to be bound by the then current version of these terms of service.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>6. Contact Information</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If you have any questions about these Terms and Conditions, please contact us.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ },
+ {
+  "wp_id": "2517",
+  "status": "publish",
+  "slug": "privacy",
+  "title": "Privacy Policy",
+  "parent_wp_id": "0",
+  "menu_order": "0",
+  "published_at": "2026-02-05 02:37:02",
+  "content": "<!-- wp:heading --><h2>Privacy Policy</h2><!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>This privacy policy describes how we collect, use, and protect your personal information when you use our website and services.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>1. Information We Collect</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We collect information that you provide directly to us, such as when you create an account, make a purchase, or contact us for support. This may include your name, email address, mailing address, phone number, and payment information.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>2. How We Use Your Information</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We use the information we collect to:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul>\n<li>Process and fulfill your orders</li>\n<li>Send you order confirmations and updates</li>\n<li>Respond to your comments and questions</li>\n<li>Improve our website and services</li>\n<li>Send you marketing communications (with your consent)</li>\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>3. Information Sharing</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We do not sell, trade, or rent your personal information to third parties. We may share your information with service providers who assist us in operating our website and conducting our business, as long as those parties agree to keep this information confidential.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>4. Data Security</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>5. Your Rights</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>You have the right to access, update, or delete your personal information at any time. You may also opt out of receiving marketing communications from us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>6. Cookies</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We use cookies to enhance your experience on our website. You can choose to disable cookies through your browser settings, though this may affect the functionality of the site.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>7. Changes to This Policy</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3>8. Contact Us</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If you have any questions about this Privacy Policy, please contact us.</p>\n<!-- /wp:paragraph -->",
+  "excerpt": "",
+  "featured_image": "",
+  "seo": {
+   "title": "",
+   "description": "",
+   "focus_keyword": "",
+   "noindex": false
+  },
+  "categories": []
+ }
+]

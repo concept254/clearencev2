@@ -1,0 +1,1 @@
+import{y as e}from"./app-Zbx1nq4N.js";var t=e(`minus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}]]),n=e(`search`,[[`path`,{d:`m21 21-4.34-4.34`,key:`14j7rj`}],[`circle`,{cx:`11`,cy:`11`,r:`8`,key:`4ej97u`}]]);export{t as n,n as t};
