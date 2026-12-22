@@ -76,8 +76,11 @@ class WordpressContentSeeder extends Seeder
     private function faqs(): void
     {
         foreach ($this->load('faqs') as $i => $r) {
+            // The old site stored FAQs in custom fields (wpcf-question / wpcf-answer), not in the post body.
             Faq::updateOrCreate(['slug' => $r['slug']], [
-                'wp_id' => $r['wp_id'], 'question' => $r['title'], 'answer' => $this->clean($r['content']),
+                'wp_id' => $r['wp_id'],
+                'question' => $r['meta']['wpcf-question'] ?? $r['title'],
+                'answer' => $this->textToHtml($r['meta']['wpcf-answer'] ?? '') ?: $this->clean($r['content']),
                 'status' => $this->status($r), 'sort_order' => $i,
             ] + $this->seo($r));
         }

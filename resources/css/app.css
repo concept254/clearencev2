@@ -30,7 +30,7 @@
 
 @layer base {
     html { scroll-behavior: smooth; }
-    body { @apply bg-white font-sans text-ink antialiased; }
+    body { @apply bg-white font-sans text-ink antialiased; overflow-x: clip; }
     h1, h2, h3, h4 { @apply font-display text-navy; letter-spacing: -0.015em; }
 }
 
@@ -93,7 +93,7 @@
 
 /* Hero slider */
 .hero-track { display: grid; }
-.hero-slide { grid-area: 1 / 1; position: relative; display: flex; align-items: center; min-height: clamp(30rem, 78vh, 42rem); opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility .9s; }
+.hero-slide { grid-area: 1 / 1; position: relative; overflow: hidden; display: flex; align-items: center; min-height: clamp(30rem, 78vh, 42rem); opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility .9s; }
 .hero-slide.is-active { opacity: 1; visibility: visible; z-index: 1; }
 .hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transform: scale(1.1); transition: transform 9s ease-out; }
 .hero-slide.is-active .hero-bg { transform: scale(1); }

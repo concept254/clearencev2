@@ -12,7 +12,7 @@
 
 @section('content')
 {{-- ============ HERO SLIDER ============ --}}
-<section class="relative isolate bg-brand-950 text-white" data-slider data-autoplay="7500" aria-roledescription="carousel" aria-label="Highlights">
+<section class="relative isolate overflow-hidden bg-brand-950 text-white" data-slider data-autoplay="7500" aria-roledescription="carousel" aria-label="Highlights">
     <div class="hero-track">
         @forelse($slides as $i => $slide)
             <article class="hero-slide" data-slide aria-hidden="{{ $i === 0 ? 'false' : 'true' }}">

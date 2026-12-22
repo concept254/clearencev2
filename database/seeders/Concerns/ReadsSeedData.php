@@ -15,6 +15,20 @@ trait ReadsSeedData
         return trim(str_replace('\n', '', (string) $html));
     }
 
+    /** Plain text from the old Toolset fields becomes tidy HTML paragraphs (existing HTML is kept as is). */
+    protected function textToHtml(?string $text): string
+    {
+        $text = trim(str_replace('\n', "\n", (string) $text));
+        if ($text === '') {
+            return '';
+        }
+        if ($text !== strip_tags($text)) {
+            return $text;
+        }
+
+        return collect(preg_split('/\n+/', $text))->map(fn ($line) => '<p>' . e(trim($line)) . '</p>')->implode('');
+    }
+
     protected function seo(array $row): array
     {
         return [
